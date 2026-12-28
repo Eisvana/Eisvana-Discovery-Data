@@ -22,7 +22,7 @@
     "@vitejs/plugin-vue": "^6.1.2",
     "@vueuse/core": "^15.1.0",
     "oxfmt": "^0.83.0",
-    "oxlint": "^1.91.0",
+    "oxlint": "^1.99.0",
     "pinia": "^4.1.0",
     "quasar": "^2.35.5",
     "sass": "^1.108.2",
